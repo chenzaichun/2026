@@ -6,10 +6,11 @@
 <!--START_SECTION:my_number-->
 | Name | Status | Streak | Today? | 
  | ---- | ---- | ---- | ---- |
+| [卷腹](https://github.com/chenzaichun/2026/issues/3) | 50 (个) | 0 | NO |
 | [哑铃卧推](https://github.com/chenzaichun/2026/issues/5) | 1470 (个) | 0 | NO |
 | [哑铃划船](https://github.com/chenzaichun/2026/issues/15) | 192 (个) | 0 | NO |
-| [哑铃侧平举](https://github.com/chenzaichun/2026/issues/4) | 1160 (个) | 0 | NO |
-| [全蹲/深蹲](https://github.com/chenzaichun/2026/issues/1) | 520 (个) | 0 | NO |
+| [哑铃侧平举](https://github.com/chenzaichun/2026/issues/4) | 1310 (个) | 0 | NO |
+| [全蹲/深蹲](https://github.com/chenzaichun/2026/issues/1) | 620 (个) | 0 | NO |
 
 <!--END_SECTION:my_number-->
 
